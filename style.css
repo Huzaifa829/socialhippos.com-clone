@@ -1,0 +1,50 @@
+.navbar .hamburger {
+    background-color: #90bc56 !important;
+}
+.navbar .hamburger:hover {
+    background-color: #90bc56 !important;
+}
+.primary-button:hover {
+    background-color: #90bc56 !important;
+}
+.social-icons{
+    display: none !important;
+}
+.footer-social-icons{
+    display: none !important;
+}
+.showcase-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  
+  .showcase-card:hover {
+    transform: scale(1.05);
+    z-index: 2;
+  }
+  
+  .showcase-container:hover .showcase-card {
+    opacity: 0.4;
+  }
+  
+  .showcase-container:hover .showcase-card:hover {
+    opacity: 1;
+  }
+  
+  
+  .client-card:hover {
+    transform: scale(1.05);
+    z-index: 2;
+  }
+  
+  .clients-container:hover .client-card {
+    opacity: 0.4;
+  }
+  
+  .clients-container:hover .client-card:hover {
+    opacity: 1;
+  }
+  

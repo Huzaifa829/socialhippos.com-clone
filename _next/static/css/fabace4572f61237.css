@@ -1,0 +1,30 @@
+.page__pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 150px;
+}
+.page__pricing h1 {
+  color: #90bc56;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.page__pricing p {
+  margin-bottom: 30px;
+  text-align: center;
+}
+.page__pricing .tabs {
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+.page__pricing .tabs button {
+  padding: 5px 25px;
+  background-color: transparent;
+  border: none;
+  font-family: var(--anton);
+  font-size: 16px;
+}
+.page__pricing .tabs .active-tab {
+  background-color: #90bc56;
+  color: #fff;
+}

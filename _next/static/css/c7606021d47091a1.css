@@ -1,0 +1,289 @@
+.page__about .hero {
+  width: 100%;
+  position: relative;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.page__about .hero .overlay-image {
+  top: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  z-index: -1;
+  align-items: center;
+  object-fit: cover;
+}
+.page__about .hero .top-heading {
+  margin-bottom: 30px;
+}
+.page__about .hero .top-heading h1 {
+  color: #fff;
+  width: 90%;
+}
+.page__about .hero .hero-container {
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  grid-gap: 50px;
+  gap: 50px;
+}
+.page__about .hero .hero-container .left p {
+  width: 85%;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+.page__about .hero .hero-container .left button {
+  margin-top: 30px;
+}
+.page__about .hero .hero-container .right {
+  display: flex;
+  height: 100%;
+  justify-content: flex-end;
+  flex-direction: column;
+  gap: 10px;
+}
+.page__about .hero .hero-container .right p {
+  font-family: var(--firaSans);
+  width: 100%;
+  font-size: 17px;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+@media screen and (max-width: 1200px) {
+  .page__about .hero {
+    padding-top: 150px;
+  }
+}
+@media screen and (max-width: 780px) {
+  .page__about .hero .hero-container {
+    grid-template-columns: 1fr;
+  }
+}
+@media screen and (max-width: 570px) {
+  .page__about .hero .hero-container {
+    grid-template-columns: 1fr;
+  }
+  .page__about .hero .hero-container .right p {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 450px) {
+  .page__about .hero .hero-container {
+    grid-template-columns: 1fr;
+  }
+}
+.page__about .about-slider {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  min-height: 350px;
+  margin-top: 100px;
+}
+.page__about .about-slider .left {
+  position: relative;
+}
+.page__about .about-slider .left h1 {
+  transform: translate(-100%, 100%) rotate(-90deg);
+  transform-origin: top right;
+  white-space: nowrap;
+  position: absolute;
+  color: #90bc56;
+  top: -85px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.page__about .about-slider .right {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.page__about .about-slider .right .slide {
+  min-width: 100%;
+  transition: all 0.6s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.page__about .about-slider .right .slide .point {
+  color: #90bc56;
+  font-weight: 700;
+}
+.page__about .about-slider .right button {
+  border: none;
+  position: absolute;
+  right: 0;
+  background-color: #f4fbff;
+  bottom: 0;
+  border-radius: 50%;
+}
+.page__about .about-slider .right button svg {
+  width: 70px;
+}
+.page__about .about-slider .right button svg:hover path {
+  fill: #142e41;
+}
+.page__about .about-slider .right button svg:hover .arrow-inside {
+  stroke: #142e41;
+}
+@media screen and (max-width: 570px) {
+  .page__about .about-slider {
+    margin-top: 70px;
+  }
+  .page__about .about-slider .left h1 {
+    top: -65px;
+  }
+  .page__about .about-slider .right button img {
+    width: 60px;
+  }
+}
+@media screen and (max-width: 380px) {
+  .page__about .about-slider {
+    grid-template-columns: 1fr;
+  }
+  .page__about .about-slider .left {
+    display: none;
+  }
+  .page__about .about-slider .left h1 {
+    top: -65px;
+  }
+  .page__about .about-slider .right button img {
+    width: 50px;
+  }
+}
+.page__about .contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  color: #0f2e40;
+  margin-top: 100px;
+}
+.page__about .contact .left {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 70%;
+}
+.page__about .contact .left h1 {
+  font-family: var(--anton);
+  font-size: 60px;
+  line-height: 110%;
+  font-weight: 400;
+}
+.page__about .contact .left h3 {
+  font-family: var(--anton);
+  font-size: 30px;
+  margin-bottom: 20px;
+  line-height: 110%;
+  font-weight: 400;
+}
+.page__about .contact .left a {
+  font-family: var(--firaSans);
+  color: #0f2e40;
+}
+.page__about .contact .left .office-locations {
+  display: flex;
+  gap: 20px;
+  font-family: var(--firaSans);
+}
+.page__about .contact .left .office-locations .icon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+.page__about .contact .left .social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.page__about .contact .left .social-icons img {
+  width: 25px;
+}
+.page__about .contact .right {
+  border: 3px solid #90bc56;
+  padding: 20px 40px;
+  position: relative;
+  background-color: #fff;
+}
+.page__about .contact .right .sticker {
+  position: absolute;
+  background-color: #90bc56;
+  font-size: 50px;
+  transform: rotate(-90deg);
+  left: -116px;
+  top: 39px;
+  padding: 0 15px;
+  color: #fff;
+  font-family: var(--anton);
+  transform-origin: center center;
+}
+.page__about .contact .right form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: var(--firaSans);
+}
+.page__about .contact .right form .services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 5px;
+  gap: 5px;
+}
+.page__about .contact .right form .services .service {
+  display: flex;
+  gap: 5px;
+  position: relative;
+  align-items: center;
+}
+.page__about .contact .right form .input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.page__about .contact .right form .input-container input {
+  outline: none;
+  border: none;
+  border-bottom: 2px solid gray;
+  background-color: transparent;
+}
+.page__about .contact .right form .input-container textarea {
+  outline: none;
+  border: none;
+  border-bottom: 2px solid gray;
+  resize: none;
+}
+.page__about .contact .right form button {
+  width: 100%;
+}
+@media screen and (max-width: 1000px) {
+  .page__about .contact {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 70px;
+  }
+  .page__about .contact .left {
+    width: 100%;
+  }
+  .page__about .contact .left h1 {
+    display: none;
+  }
+  .page__about .contact .right .sticker {
+    transform: rotate(0);
+    left: -4px;
+    top: -46px;
+    font-size: 30px;
+  }
+}
+.page__about .contact-mobile-heading h1 {
+  font-family: var(--anton);
+  font-size: 50px;
+  line-height: 110%;
+  font-weight: 400;
+  display: none;
+  color: #0f2e40;
+}
+@media screen and (max-width: 1000px) {
+  .page__about .contact-mobile-heading h1 {
+    margin-top: 70px;
+    display: block;
+  }
+}

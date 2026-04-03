@@ -1,0 +1,9 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[534],{9225:function(e,r,t){Promise.resolve().then(t.t.bind(t,7449,23)),Promise.resolve().then(t.bind(t,1828))},1828:function(e,r,t){"use strict";t.r(r);var n=t(7437),s=t(2669);t(2265),r.default=e=>{let{title:r,partner:t,image:o}=e;return(0,n.jsxs)("div",{onMouseEnter:e=>{let r=(0,s.m)(e.currentTarget);e.currentTarget.classList.add("active-card"),null==r||r.forEach(e=>{e.classList.add("not-active-card")})},onMouseLeave:e=>{let r=e.currentTarget.parentNode.childNodes;r.forEach(e=>{e.classList.remove("active-card"),e.classList.remove("not-active-card")})},className:"client-card",children:[(0,n.jsx)("img",{src:o,alt:r}),(0,n.jsx)("h1",{className:"title",children:r})]})}},2669:function(e,r,t){"use strict";t.d(r,{m:function(){return getSiblings}});let getSiblings=e=>Array.from(e.parentNode.childNodes).filter(r=>1===r.nodeType&&r!==e)},7449:function(){},622:function(e,r,t){"use strict";/**
+ * @license React
+ * react-jsx-runtime.production.min.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */var n=t(2265),s=Symbol.for("react.element"),o=Symbol.for("react.fragment"),c=Object.prototype.hasOwnProperty,i=n.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED.ReactCurrentOwner,a={key:!0,ref:!0,__self:!0,__source:!0};function q(e,r,t){var n,o={},l=null,u=null;for(n in void 0!==t&&(l=""+t),void 0!==r.key&&(l=""+r.key),void 0!==r.ref&&(u=r.ref),r)c.call(r,n)&&!a.hasOwnProperty(n)&&(o[n]=r[n]);if(e&&e.defaultProps)for(n in r=e.defaultProps)void 0===o[n]&&(o[n]=r[n]);return{$$typeof:s,type:e,key:l,ref:u,props:o,_owner:i.current}}r.Fragment=o,r.jsx=q,r.jsxs=q},7437:function(e,r,t){"use strict";e.exports=t(622)}},function(e){e.O(0,[971,158,744],function(){return e(e.s=9225)}),_N_E=e.O()}]);

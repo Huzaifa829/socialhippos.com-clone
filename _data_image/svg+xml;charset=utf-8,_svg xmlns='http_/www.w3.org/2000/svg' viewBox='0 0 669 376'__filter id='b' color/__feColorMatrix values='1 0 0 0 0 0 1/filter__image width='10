@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charSet="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="preload"
+      href="/_next/static/media/149d6f443a8e5c54-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link
+      rel="preload"
+      href="/_next/static/media/4c7655c11f7bd97b-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link
+      rel="preload"
+      href="/_next/static/media/4d1af68a2715a16a-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link
+      rel="preload"
+      href="/_next/static/media/5ea63b290dc24b98-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link
+      rel="preload"
+      href="/_next/static/media/7806ef5df85cda4a-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link
+      rel="preload"
+      href="/_next/static/media/7b16d6bf437d2efc-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link rel="preload" href="" as="font" crossorigin="" type="font/woff2" />
+    <link
+      rel="preload"
+      href="/_next/static/media/d640c12be4fc4867-s.p.woff2"
+      as="font"
+      crossorigin=""
+      type="font/woff2"
+    />
+    <link rel="preload" as="image" href="/images/logo.svg" />
+    <link rel="preload" as="image" href="/images/sidebar.webp" />
+    <link rel="preload" as="image" href="/images/thank-you/logo.svg" />
+    <link rel="preload" as="image" href="/images/icons/dropdown.svg" />
+    <link rel="preload" as="image" href="/images/footer-logo.svg" />
+    <link
+      rel="stylesheet"
+      href="/_next/static/css/2580629461fd41b0.css"
+      data-precedence="next"
+    />
+    <link
+      rel="stylesheet"
+      href="/_next/static/css/abe4102c55d69a1d.css"
+      data-precedence="next"
+    />
+    <link
+      rel="preload"
+      as="script"
+      fetchPriority="low"
+      href="/_next/static/chunks/webpack-8d577545a5ff8f96.js"
+    />
+    <script
+      src="/_next/static/chunks/fd9d1056-e3d65a43af629b68.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/158-3eec8b0d5bb47174.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/main-app-4e7d977984b4fa9c.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/779-1e4879d2658b9935.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/994-5eb397027ebc32d6.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/app/layout-f7fb13a05ae7280e.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/app/error-2ac88be94da1f875.js"
+      async=""
+    ></script>
+    <script
+      src="/_next/static/chunks/app/not-found-602931e6db4afa9a.js"
+      async=""
+    ></script>
+    <meta name="robots" content="noindex" />
+    <meta
+      name="google-site-verification"
+      content="0ZYGgQcaU60R0iyP1_2wRsPIjXMwbeqEb5pykcjEEE8"
+    />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="40x40" />
+    <meta name="next-size-adjust" />
+    <script
+      src="/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js"
+      noModule=""
+    ></script>
+  </head>
+  <body class="__variable_6fce18 __variable_970793">
+    <div id="fb-root"></div>
+    <div id="fb-customer-chat" class="fb-customerchat"></div>
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MWZJKJS"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <div
+      id="placeholder-loading"
+      style="
+        width: 100vw;
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        background: #90bc56;
+        z-index: 999;
+        position: fixed;
+        top: 0;
+        left: 0;
+        scale: 4;
+        transition: 0.6s ease all;
+        pointer-events: auto;
+      "
+    ></div>
+    <nav class="navbar">
+      <a class="logo" href="/"><img src="/images/logo.svg" alt="logo" /></a
+      ><button class="hamburger">
+        <span class="line-1"></span><span class="line-2"></span
+        ><span class="line-3"></span>
+      </button>
+      <div class="side-menu-overlay">
+        <div class="side-menu-left">
+          <div class="side-menu-left-left">
+            <h3>SERVICES</h3>
+            <ul class="side-menu-services-container">
+              <li class="side-menu-services-item">
+                <a class="" href="/social-media-marketing"
+                  >Social Media Marketing</a
+                >
+              </li>
+              <li class="side-menu-services-item">
+                <a class="" href="/google-ads">Google Ads</a>
+              </li>
+              <li class="side-menu-services-item">
+                <a class="" href="/search-engine-optimization"
+                  >Search Engine Optimization</a
+                >
+              </li>
+              <li class="side-menu-services-item">
+                <a class="" href="/email-marketing">Email Marketing</a>
+              </li>
+              <li class="side-menu-services-item">
+                <a class="" href="/shopify-development">Shopify Development</a>
+              </li>
+            </ul>
+            <ul class="side-menu-additional-links">
+              <li class="side-menu-services-item">
+                <a
+                  href="/cdn-cgi/l/email-protection#0f666169604f7c606c666e6367667f7f607c216c6062"
+                  ><span
+                    class="__cf_email__"
+                    data-cfemail="5a33343c351a293539333b3632332a2a352974393537"
+                    >info@shopskey.com</span
+                  ></a
+                >
+              </li>
+            </ul>
+            <div class="social-icons">
+              <a
+                href="https://www.facebook.com/socialhippos"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  alt="facebook"
+                  loading="lazy"
+                  width="40"
+                  height="40"
+                  decoding="async"
+                  data-nimg="1"
+                  style="color: transparent"
+                  src="/images/icons/facebook.svg" /></a
+              ><a
+                href="https://www.linkedin.com/company/socialhippos"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  alt="linkedin"
+                  loading="lazy"
+                  width="40"
+                  height="40"
+                  decoding="async"
+                  data-nimg="1"
+                  style="color: transparent"
+                  src="/images/icons/linkedin.svg" /></a
+              ><a
+                href="https://www.instagram.com/socialhippos"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  alt="instagram"
+                  loading="lazy"
+                  width="40"
+                  height="40"
+                  decoding="async"
+                  data-nimg="1"
+                  style="color: transparent"
+                  src="/images/icons/instagram.svg" /></a
+              ><a
+                href="https://www.youtube.com/@socialhippo6611"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  alt="youtube"
+                  loading="lazy"
+                  width="40"
+                  height="40"
+                  decoding="async"
+                  data-nimg="1"
+                  style="color: transparent"
+                  src="/images/icons/youtube.svg"
+              /></a>
+            </div>
+          </div>
+          <div class="side-menu-left-right">
+            <ul class="side-menu-links-container">
+              <li class="side-menu-link"><a href="/about">ABOUT</a></li>
+              <li class="side-menu-link">
+                <a href="/what-we-do">WHAT WE DO</a>
+              </li>
+              <li class="side-menu-link"><a href="/work">WORK</a></li>
+              <li class="side-menu-link"><a href="/scanwix">SCANWIX™</a></li>
+              <li class="side-menu-link"><a href="/blog">BLOG</a></li>
+              <li class="side-menu-link"><a href="/contact">CONTACT</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="side-menu-right">
+          <img src="/images/sidebar.webp" alt="SideMenu" />
+        </div>
+      </div>
+    </nav>
+    <div class="page__thank-you">
+      <img
+        src="/images/thank-you/logo.svg"
+        alt="Thank You"
+        width=""
+        height=""
+      />
+      <h1 class="primary-heading">404</h1>
+    </div>
+    <footer class="footer">
+      <div class="container footer-top">
+        <div class="footer-links-container">
+          <span class="footer-link-title"
+            >CONTACT<img
+              src="/images/icons/dropdown.svg"
+              class="drop-icon"
+              alt="dropdown" /></span
+          ><a
+            class="footer-link"
+            href="/cdn-cgi/l/email-protection#640d0a020b24170b070d05080c0d14140b174a070b09"
+            ><span
+              class="__cf_email__"
+              data-cfemail="4f262129200f3c202c262e2327263f3f203c612c2022"
+              >info@shopskey.com</span
+            ></a
+          ><a class="footer-link" href="tel:0061283193110">+61 280 050 429</a
+          ><a class="footer-link" href="/contact">Office Locations</a
+          ><a class="footer-link" href="/contact">Support</a
+          ><a class="footer-link" href="/contact">Help Center</a>
+        </div>
+        <div class="footer-links-container">
+          <span class="footer-link-title"
+            >SOLUTIONS<img
+              src="/images/icons/dropdown.svg"
+              class="drop-icon"
+              alt="dropdown" /></span
+          ><a class="footer-link" href="/social-media-marketing"
+            >Social Media Marketing</a
+          ><a class="footer-link" href="/shopify-development"
+            >Shopify Development</a
+          ><a class="footer-link" href="/influencer-marketing"
+            >Influencer Marketing</a
+          ><a class="footer-link" href="/email-marketing">Email Marketing</a
+          ><a class="footer-link" href="/branding-and-design"
+            >Branding &amp; Design</a
+          ><a class="footer-link" href="/google-ads">Search Engine Marketing</a
+          ><a class="footer-link" href="/search-engine-optimization"
+            >Search Engine Optimization</a
+          >
+        </div>
+        <div class="footer-links-container">
+          <span class="footer-link-title"
+            >INDUSTRIES<img
+              src="/images/icons/dropdown.svg"
+              class="drop-icon"
+              alt="dropdown" /></span
+          ><a class="footer-link" href="/online-retail">Online Retail</a
+          ><a class="footer-link" href="/food-and-drink">Food &amp; Drink</a
+          ><a class="footer-link" href="/real-estate">Real Estate</a>
+        </div>
+        <div class="footer-links-container">
+          <span class="footer-link-title"
+            >ABOUT<img
+              src="/images/icons/dropdown.svg"
+              class="drop-icon"
+              alt="dropdown" /></span
+          ><a class="footer-link" href="/about">About ShopsKey</a
+          ><a class="footer-link" href="/pricing">Pricing</a
+          ><a class="footer-link" href="/contact">Contact US</a
+          ><a class="footer-link" href="/contact">Careers</a>
+        </div>
+        <div class="footer-links-container">
+          <span class="footer-link-title"
+            >RESOURCES<img
+              src="/images/icons/dropdown.svg"
+              class="drop-icon"
+              alt="dropdown" /></span
+          ><a class="footer-link" href="/blog">Blog</a
+          ><a class="footer-link" href="/social-media-glossary"
+            >Social Media Glossary</a
+          ><a class="footer-link" href="/search-engine-glossary"
+            >Search Engine Glossary</a
+          >
+        </div>
+      </div>
+      <div class="container footer-logo">
+        <img src="/images/footer-logo.svg" alt="logo" />
+      </div>
+      <div class="container divider"><div class="line"></div></div>
+      <div class="container footer-bottom">
+        <div class="left">
+          <div class="language-select-container">
+            <img
+              alt="Social Hippo Globe"
+              loading="lazy"
+              width="40"
+              height="40"
+              decoding="async"
+              data-nimg="1"
+              style="color: transparent"
+              src="/images/icons/globe.svg"
+            /><span>English</span><span>▼</span>
+          </div>
+          <div class="bottom-links">
+            <a href="/">Privacy</a><a href="/">Terms of Services</a>
+          </div>
+          <div class="footer-social-icons">
+            <a target="_blank" href="https://www.facebook.com/socialhippos"
+              ><img
+                alt="facebook icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/facebook-white.svg" /></a
+            ><a target="_blank" href="https://www.instagram.com/socialhippos"
+              ><img
+                alt="instagram icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/instagram-white.svg" /></a
+            ><a target="_blank" href="https://twitter.com/social_hippos"
+              ><img
+                alt="twitter icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/twitter-white.svg" /></a
+            ><a target="_blank" href="https://www.youtube.com/@socialhippos"
+              ><img
+                alt="youtube icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/youtube-white.svg" /></a
+            ><a
+              target="_blank"
+              href="https://www.linkedin.com/company/socialhippos"
+              ><img
+                alt="linkedin icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/linkedin-white.svg" /></a
+            ><a target="_blank" href="https://www.pinterest.com/socialhippos/"
+              ><img
+                alt="pinterest icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/pinterest-white.svg" /></a
+            ><a target="_blank" href="/"
+              ><img
+                alt="tiktok icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/tiktok-white.svg"
+            /></a>
+          </div>
+          <div class="copyright">
+            <span>©</span><span>Copyright 2024 ShopsKey Pty Ltd</span>
+          </div>
+        </div>
+        <div class="right">
+          <div class="footer-social-icons">
+            <a target="_blank" href="https://www.facebook.com/socialhippos"
+              ><img
+                alt="facebook icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/facebook-white.svg" /></a
+            ><a target="_blank" href="https://www.instagram.com/socialhippos"
+              ><img
+                alt="instagram icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/instagram-white.svg" /></a
+            ><a target="_blank" href="https://twitter.com/social_hippos"
+              ><img
+                alt="twitter icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/twitter-white.svg" /></a
+            ><a target="_blank" href="https://www.youtube.com/@socialhippos"
+              ><img
+                alt="youtube icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/youtube-white.svg" /></a
+            ><a
+              target="_blank"
+              href="https://www.linkedin.com/company/socialhippos"
+              ><img
+                alt="linkedin icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/linkedin-white.svg" /></a
+            ><a target="_blank" href="https://www.pinterest.com/socialhippos/"
+              ><img
+                alt="pinterest icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/pinterest-white.svg" /></a
+            ><a target="_blank" href="/"
+              ><img
+                alt="tiktok icon"
+                loading="lazy"
+                width="40"
+                height="40"
+                decoding="async"
+                data-nimg="1"
+                style="color: transparent"
+                src="/images/icons/tiktok-white.svg"
+            /></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script
+      src="/_next/static/chunks/webpack-8d577545a5ff8f96.js"
+      async=""
+    ></script>
+    <script>
+      (self.__next_f = self.__next_f || []).push([0]);
+      self.__next_f.push([2, null]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        '1:HL["/_next/static/media/149d6f443a8e5c54-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n2:HL["/_next/static/media/4c7655c11f7bd97b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n3:HL["/_next/static/media/4d1af68a2715a16a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n4:HL["/_next/static/media/5ea63b290dc24b98-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n5:HL["/_next/static/media/7806ef5df85cda4a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n6:HL["/',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        '_next/static/media/7b16d6bf437d2efc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n7:HL["","font",{"crossOrigin":"","type":"font/woff2"}]\n8:HL["/_next/static/media/d640c12be4fc4867-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]\n9:HL["/_next/static/css/2580629461fd41b0.css","style"]\n0:"$La"\n',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        'b:HL["/_next/static/css/abe4102c55d69a1d.css","style"]\n',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        'c:I[3728,[],""]\ne:I[9928,[],""]\nf:I[3994,["779","static/chunks/779-1e4879d2658b9935.js","994","static/chunks/994-5eb397027ebc32d6.js","185","static/chunks/app/layout-f7fb13a05ae7280e.js"],""]\n12:I[1732,["779","static/chunks/779-1e4879d2658b9935.js","994","static/chunks/994-5eb397027ebc32d6.js","185","static/chunks/app/layout-f7fb13a05ae7280e.js"],""]\n13:I[3448,["779","static/chunks/779-1e4879d2658b9935.js","994","static/chunks/994-5eb397027ebc32d6.js","185","static/chunks/app/layout-f7fb13a05ae7280e.js"],"LoadingProvider"]\n14:I[2994,["779","static/chunks/779-1e4879d2658b9935.js","994","static/chunks/994-5eb397027ebc32d6.js","185","static/chunks/app/layout-f7fb13a05ae7280e.js"],""]\n15:I[4254,["779","static/chunks/779-1e4879d2658b9935.js","994","static/chunks/994-5eb397027ebc32d6.js","185","static/chunks/app/layout-f7fb13a05ae7280e.js"],""]\n16:I[6954,[],""]\n17:I[419,["601","static/chunks/app/error-2ac88be94da1f875.js"],""]\n18:I[7264,[],""]\n19:I[2954,["160","static/chunks/app/not-found-602931e6db4afa9a.js"],""]\n1b:I[8297,[],""]\n1c:I[2109,["779","static/chunks/779-1e4879d2658b9935.js","994","static/chunks/994-5eb397027ebc32d6.js","185","static/chunks/app/layout-f7fb13a05ae7280e.js"],""]\n10:Tc72,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What services does ShopsKey offer?","acceptedAnswer":{"@type":"Answer","text":"ShopsKey provides social media management, content creation, digital advertising, and brand strategy services."}},{"@type":"Question","name":"How can ShopsKey help improve my social media presence?","acceptedAnswer":{"@type":"Answer","text":"Our experts craft engaging content, implement targeted strategies, and use analytics to enhance your social media visibility and engagement."}},{"@type":"Question","name":"Does ShopsKey offer custom content creation?","acceptedAnswer":{"@type":"Answer","text":"Yes, we create tailor-made content aligned with your brand voice and objectives for various platforms."}},{"@type":"Question","name":"Can ShopsKey assist with ad campaigns?","acceptedAnswer":{"@type":"Answer","text":"Absolutely, we specialize in designing and running targeted ad campaigns across social media platforms to drive engagement and conversions."}},{"@type":"Question","name":"Does ShopsKey provide analytics and reporting?","acceptedAnswer":{"@type":"Answer","text":"Yes, we offer detailed analytics and regular reports to track performance, measure results, and optimize strategies."}},{"@type":"Question","name":"How does ShopsKey approach brand strategy?","acceptedAnswer":{"@type":"Answer","text":"We analyze your brand, target audience, and market trends to develop effective strategies focused on achieving your business goals."}},{"@type":"Question","name":"What sets ShopsKey apart in social media management?","acceptedAnswer":{"@type":"Answer","text":"Our personalized approach, data-driven strategies, and commitment to client success distinguish us in social media management."}},{"@type":"Question","name":"Is ShopsKey suitable for small businesses?","acceptedAnswer":{"@type":"Answer","text":"Absolutely, we cater to businesses of all sizes, offering scalable services designed to meet individual needs."}},{"@type":"Question","name":"Can ShopsKey handle multiple social media platforms?","acceptedAnswer":{"@type":"Answer","text":"Yes, we manage various platforms efficiently, ensuring a consistent and engaging online presence for your brand."}},{"@type":"Question","name":"How does ShopsKey ensure content aligns with my brand?","acceptedAnswer":{"@type":"Answer","text":"We collaborate closely with you, understanding your brand ethos, tone, and goals to produce content that reflects your identity."}},{"@type":"Question","name":"what services ShopsKey offer?","acceptedAnswer":{"@type":"Answer","text":"ShopsKey is an on-demand subscription-based social media design and management agency. We have brilliant designers who can create scroll-stopping designs and expert managers who can boost your business\'s social ',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        'media presence."}},{"@type":"Question","name":"Services ShopsKey offer?","acceptedAnswer":{"@type":"Answer","text":"ShopsKey offers Social Media Marketing,Shopify Development,Influencer Marketing,Email Marketing,Branding \u0026 Design,Search Engine Marketing and Search Engine Optimization."}}]}11:Tbf9,{"@context":"https://schema.org/","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ShopsKey","item":"https://socialhippos.com/"},{"@type":"ListItem","position":2,"name":"Social Media Marketing","item":"https://socialhippos.com/social-media-marketing"},{"@type":"ListItem","position":3,"name":"Shopify Development","item":"https://socialhippos.com/shopify-development"},{"@type":"ListItem","position":4,"name":"Influencer Marketing","item":"https://socialhippos.com/influencer-marketing"},{"@type":"ListItem","position":5,"name":"Email Marketing","item":"https://socialhippos.com/email-marketing"},{"@type":"ListItem","position":6,"name":"Branding and Design","item":"https://socialhippos.com/branding-and-design"},{"@type":"ListItem","position":7,"name":"Google Ads","item":"https://socialhippos.com/google-ads"},{"@type":"ListItem","position":8,"name":"Search Engine Optimization","item":"https://socialhippos.com/search-engine-optimization"},{"@type":"ListItem","position":9,"name":"About","item":"https://socialhippos.com/about"},{"@type":"ListItem","position":10,"name":"Pricing","item":"https://socialhippos.com/pricing"},{"@type":"ListItem","position":11,"name":"Contact Us","item":"https://socialhippos.com/contact"},{"@type":"ListItem","position":12,"name":"Online retail","item":"https://socialhippos.com/online-retail"},{"@type":"ListItem","position":13,"name":"Food and Drink","item":"https://socialhippos.com/food-and-drink"},{"@type":"ListItem","position":14,"name":"Real Estate","item":"https://socialhippos.com/real-estate"},{"@type":"ListItem","position":15,"name":"Social Media Glossary","item":"https://socialhippos.com/social-media-glossary"},{"@type":"ListItem","position":16,"name":"search Engine Glossary","item":"https://socialhippos.com/search-engine-glossary"},{"@type":"ListItem","position":17,"name":"blog Tiktok Marketing is it right for your business","item":"https://socialhippos.com/blog/tikTok-marketing-is-it-right-for-your-business"},{"@type":"ListItem","position":18,"name":"blog Ecommerce Website Maintenance Tips","item":"https://socialhippos.com/blog/Ecommerce-Website-Maintenance-Tips"},{"@type":"ListItem","position":19,"name":"blog 6-Key benefits of seo for your business","item":"https://socialhippos.com/blog/6-Key-benefits-of-seo-for-your-business"},{"@type":"ListItem","position":20,"name":"blog why your business needs seo","item":"https://socialhippos.com/blog/why-your-business-needs-seo"},{"@type":"ListItem","position":21,"name":"blog the power of social media","item":"https://socialhippos.com/blog/the-power-of-social-media"},{"@type":"ListItem","position":22,"name":"blog shopify unleashed","item":"https://socialhippos.com/blog/shopify-unleashed"},{"@type":"ListItem","position":23,"name":"blog influencer marketing","item":"https://socialhippos.com/blog/influencer-marketing"},{"@type":"ListItem","position":24,"name":"11 Steps to Build Your Personal Brand on Social Media","item":"https://socialhippos.com/blog/11-Steps-to-Build-Your-Personal-Brand-on-Social-Media"}]}a:[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2580629461fd41b0.css","precedence":"next","crossOrigin":"$undefined"}]],["$","$Lc",null,{"buildId":"HgyREnUWLwltuTz2-7aYW","assetPrefix":"","initialCanonicalUrl":"/%22data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=\'http:/www.w3.org/2000/svg\'%20viewBox=\'0%200%20669%20376\'%3E%3Cfilter%20id=\'b\'%20color-interpolation-filters=\'sRGB\'%3E%3CfeGaussianBlur%20stdDeviation=\'20\'/%3E%3CfeColorMatrix%20values=\'1%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%20100%20-1\'%20result=\'s\'/%3E%3CfeFlood%20x=\'0\'%20y=\'0\'%20width=\'100%25\'%20height=\'100%25\'/%3E%3CfeComposite%20operator=\'out\'%20in=\'s\'/%3E%3CfeComposite%20in2=\'SourceGraphic\'/%3E%3CfeGaus',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        'sianBlur%20stdDeviation=\'20\'/%3E%3C/filter%3E%3Cimage%20width=\'100%25\'%20height=\'100%25\'%20x=\'0\'%20y=\'0\'%20preserveAspectRatio=\'none\'%20style=\'filter:%20url(%23b","initialTree":["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],"initialHead":[["$","meta",null,{"name":"robots","content":"noindex"}],"$Ld"],"globalErrorComponent":"$e","children":[null,["$","html",null,{"lang":"en","children":["$","body",null,{"className":"__variable_6fce18 __variable_970793","children":[[["$","div",null,{"id":"fb-root"}],["$","div",null,{"id":"fb-customer-chat","className":"fb-customerchat"}],["$","$Lf",null,{"id":"messenger-tag","strategy":"afterInteractive","dangerouslySetInnerHTML":{"__html":"var chatbox = document.getElementById(\'fb-customer-chat\');\\n            chatbox.setAttribute(\\"page_id\\", \\"103684208592123\\");\\n            chatbox.setAttribute(\\"attribution\\", \\"biz_inbox\\");"}}],["$","$Lf",null,{"id":"messenger-sdk","strategy":"afterInteractive","dangerouslySetInnerHTML":{"__html":"window.fbAsyncInit = function() {\\n              FB.init({\\n                xfbml            : true,\\n                version          : \'v18.0\'\\n              });\\n            };\\n            (function(d, s, id) {\\n              var js, fjs = d.getElementsByTagName(s)[0];\\n              if (d.getElementById(id)) return;\\n              js = d.createElement(s); js.id = id;\\n              js.src = \'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js\';\\n              fjs.parentNode.insertBefore(js, fjs);\\n            }(document, \'script\', \'facebook-jssdk\'));"}}]],[["$","$Lf",null,{"id":"gtm-script","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\'gtm.start\':\\n          new Date().getTime(),event:\'gtm.js\'});var f=d.getElementsByTagName(s)[0],\\n          j=d.createElement(s),dl=l!=\'dataLayer\'?\'\u0026l=\'+l:\'\';j.async=true;j.src=\\n          \'https://www.googletagmanager.com/gtm.js?id=\'+i+dl;f.parentNode.insertBefore(j,f);\\n          })(window,document,\'script\',\'dataLayer\',\'GTM-MWZJKJS\')"}],["$","noscript",null,{"children":["$","iframe",null,{"src":"https://www.googletagmanager.com/ns.html?id=GTM-MWZJKJS","height":"0","width":"0","style":{"display":"none","visibility":"hidden"}}]}],["$","$Lf",null,{"id":"scheme","type":"application/ld+json","strategy":"afterInteractive","dangerouslySetInnerHTML":{"__html":"{\\"@context\\":\\"https://schema.org\\",\\"@type\\":\\"Organization\\",\\"name\\":\\"Social Hiippos Australia\\",\\"url\\":\\"https://socialhippos.com/\\",\\"logo\\":\\"https://socialhippos.com/images/logo.svg\\",\\"sameAs\\":[\\"https://www.facebook.com/socialhippos\\",\\"https://www.instagram.com/socialhippos\\",\\"https://www.youtube.com/@socialhippos\\",\\"https://www.linkedin.com/uas/login?session_redirect=%2Fcompany%2F73192126\\",\\"https://socialhippos.com/\\",\\"https://www.pinterest.com/socialhippos/\\"]}"}}],["$","$Lf",null,{"id":"scheme2","type":"application/ld+json","strategy":"afterInteractive","dangerouslySetInnerHTML":{"__html":"{\\"@context\\":\\"https://schema.org/\\",\\"@type\\":\\"WebSite\\",\\"name\\":\\"ShopsKey Australia\\",\\"url\\":\\"https://socialhippos.com/\\",\\"potentialAction\\":{\\"@type\\":\\"SearchAction\\",\\"target\\":\\"https://socialhippos.com/about{search_term_string}\\",\\"query-input\\":\\"required name=search_term_string\\"}}"}}],["$","$Lf",null,{"id":"schema-faq","type":"application/ld+json","strategy":"afterInteractive","dangerouslySetInnerHTML":{"__html":"$10"}}],["$","$Lf",null,{"id":"breadcrumb-list","type":"application/ld+json","strategy":"afterInteractive","dangerouslySetInnerHTML":{"__html":"$11"}}]],["$","$L12",null,{"pixelId":"863135088009012","event":"PageView"}],["$","$L13",null,{"children":[["$","$L14",null,{}],["$","$L15",null,{}],["$","$L16",null,{"parallelRouterKey":"children","segmentPath":["children"],"loading":"$undefined","loadingStyles":"$undefined","loadingScripts":"$undefined","hasLoading":false,"error":"$17","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/abe4102c55d69a1d.css","precedence":"next","crossOrigin":"$undefined"}]],"errorScripts":[],"template":["$","$L18',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([
+        1,
+        '",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","$L19",null,{}],"notFoundStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/abe4102c55d69a1d.css","precedence":"next","crossOrigin":"$undefined"}]],"childProp":{"current":["$L1a",["$","$L1b",null,{"propsForComponent":{"params":{},"searchParams":{}},"Component":"$19","isStaticGeneration":false}],null],"segment":"__PAGE__"},"styles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/abe4102c55d69a1d.css","precedence":"next","crossOrigin":"$undefined"}]]}],["$","$L1c",null,{}]]}]]}]}],null]}]]\nd:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","meta","2",{"name":"google-site-verification","content":"0ZYGgQcaU60R0iyP1_2wRsPIjXMwbeqEb5pykcjEEE8"}],["$","link","3",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"40x40"}],["$","meta","4",{"name":"next-size-adjust"}]]\n1a:null\n',
+      ]);
+    </script>
+    <script>
+      self.__next_f.push([1, ""]);
+    </script>
+  </body>
+</html>
